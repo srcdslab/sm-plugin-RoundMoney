@@ -14,7 +14,7 @@ public Plugin myinfo =
 	name = "RoundMoney",
 	author = ".Rushaway",
 	description = "Gives every player a fixed amount of money at each round start",
-	version = "1.0.0",
+	version = "1.0.1",
 	url = "https://github.com/srcdslab/sm-plugin-RoundMoney"
 };
 
